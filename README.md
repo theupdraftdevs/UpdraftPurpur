@@ -1,6 +1,6 @@
 # Updraft
 
-**Updraft** is the server software maintained by Updraft-Network. It is built on Paper and Purpur and aims to provide a fast, reliable, and configurable Minecraft server for network operators.
+**Updraft** is the server software maintained by theupdraftdevs. It is built on Paper and Purpur and aims to provide a fast, reliable, and configurable Minecraft server for network operators.
 
 [![License](https://img.shields.io/github/license/theupdraftdevs/UpdraftPurpur)](LICENSE)
 [![Build](https://github.com/theupdraftdevs/UpdraftPurpur/actions/workflows/build.yml/badge.svg)](https://github.com/theupdraftdevs/UpdraftPurpur/actions/workflows/build.yml)
